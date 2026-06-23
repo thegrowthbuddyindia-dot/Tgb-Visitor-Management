@@ -1,0 +1,6 @@
+{
+  "name": "The Growth Buddy",
+  "description": "Visitor tracking, meeting notes CRM, and automatic follow-up reminders for the digital marketing agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

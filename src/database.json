@@ -1,0 +1,115 @@
+{
+  "visitors": [
+    {
+      "id": "vis_1",
+      "name": "Rajesh Bhai Patel",
+      "phone": "9876543210",
+      "email": "rajesh.patel@example.com",
+      "businessName": "Patel Agro Industries",
+      "interests": [
+        "Google Ads",
+        "SEO"
+      ],
+      "referredBy": "Henil Patel (Employee)",
+      "status": "Meeting Scheduled",
+      "tags": [
+        "High Budget",
+        "Agriculture"
+      ],
+      "createdAt": "2026-06-21T10:03:43.558Z",
+      "updatedAt": "2026-06-21T10:03:43.558Z",
+      "assignedTo": "Henil Patel"
+    },
+    {
+      "id": "vis_2",
+      "name": "Pooja Shah",
+      "phone": "8765432109",
+      "email": "pooja.shah@example.com",
+      "businessName": "Pooja's Boutique",
+      "interests": [
+        "SMM",
+        "Branding"
+      ],
+      "referredBy": "Instagram Ad",
+      "status": "Followup Needed",
+      "tags": [
+        "Regular Client",
+        "Fashion"
+      ],
+      "createdAt": "2026-06-22T10:03:43.558Z",
+      "updatedAt": "2026-06-22T22:03:43.558Z",
+      "assignedTo": "Tirth Savaj"
+    },
+    {
+      "id": "vis_3",
+      "name": "Amit Mehta",
+      "phone": "7654321098",
+      "email": "amit.mehta@example.com",
+      "businessName": "Mehta Sweet Mart",
+      "interests": [
+        "SMM",
+        "Web Design",
+        "Google Ads"
+      ],
+      "referredBy": "Google Search",
+      "status": "Joined",
+      "tags": [
+        "Local Business",
+        "Food"
+      ],
+      "createdAt": "2026-06-20T10:03:43.558Z",
+      "updatedAt": "2026-06-23T06:03:43.558Z",
+      "assignedTo": "Henil Patel"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meet_1",
+      "visitorId": "vis_2",
+      "meetingDate": "2026-06-22T22:03:43.558Z",
+      "notes": "Pooja wants a full Instagram branding package with 15 posts and 5 reels per month. She also needs a fresh logo and brand book. Budget is around 18,000 to 20,000 INR per month.",
+      "budgetProposed": "₹18,000 / month",
+      "sentiment": "Positive",
+      "keyRequirements": [
+        "Instagram SMM",
+        "Logo Design",
+        "Reel Production"
+      ],
+      "employeeName": "Tirth Savaj"
+    },
+    {
+      "id": "meet_2",
+      "visitorId": "vis_3",
+      "meetingDate": "2026-06-23T06:03:43.558Z",
+      "notes": "Had a great discussion with Amitbhai about sweet mart delivery website. They need WhatsApp order integration, beautiful product photoshoot list, and local Google Ads in a 5km radius.",
+      "budgetProposed": "₹35,000 (One-time) + ₹8,000/mo",
+      "sentiment": "Positive",
+      "keyRequirements": [
+        "E-commerce website",
+        "Google Local Ads",
+        "Photoshoot"
+      ],
+      "employeeName": "Henil Patel"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "rem_1",
+      "visitorId": "vis_1",
+      "dueDate": "2026-06-24T10:03:43.558Z",
+      "remindText": "Call Rajesh Bhai to confirm Google Ads budget breakdown.",
+      "completed": false,
+      "completedAt": null,
+      "reminderType": "Call"
+    },
+    {
+      "id": "rem_2",
+      "visitorId": "vis_2",
+      "dueDate": "2026-06-25T10:03:43.558Z",
+      "remindText": "Send tailored SMM Proposal and sample reel layouts to Pooja Shah.",
+      "completed": false,
+      "completedAt": null,
+      "reminderType": "WhatsApp"
+    }
+  ]
+}
